@@ -1,22 +1,22 @@
 {
-  "run_id": "20261125T180852Z-7d1db9",
-  "started_utc": "2026-11-25T18:08:52+00:00",
+  "run_id": "20261126T175144Z-1dbe5e",
+  "started_utc": "2026-11-26T17:51:44+00:00",
   "mode": "live",
   "simulate": null,
   "sources": {
     "rba": {
-      "raw_file": "data/raw/rba/ingest_date=2026-11-25/20261125T180852Z-7d1db9.csv",
+      "raw_file": "data/raw/rba/ingest_date=2026-11-26/20261126T175144Z-1dbe5e.csv",
       "stale": false,
       "loaded": true,
-      "rows_passed": 4024,
+      "rows_passed": 4025,
       "rows_quarantined": 1,
       "flags": {
         "interbank_rate_blank_kept": 0
       },
-      "last_success_utc": "2026-11-25T18:08:53+00:00"
+      "last_success_utc": "2026-11-26T17:51:45+00:00"
     },
     "asx200": {
-      "raw_file": "data/raw/asx200/ingest_date=2026-11-25/20261125T180852Z-7d1db9.csv",
+      "raw_file": "data/raw/asx200/ingest_date=2026-11-26/20261126T175144Z-1dbe5e.csv",
       "stale": false,
       "loaded": true,
       "rows_passed": 508,
@@ -24,10 +24,10 @@
       "flags": {
         "zero_or_missing_volume_set_blank": 2
       },
-      "last_success_utc": "2026-11-25T18:08:54+00:00"
+      "last_success_utc": "2026-11-26T17:51:46+00:00"
     }
   },
   "serve_built": true,
-  "latest_trade_date": "2026-11-25",
-  "finished_utc": "2026-11-25T18:08:54+00:00"
+  "latest_trade_date": "2026-11-26",
+  "finished_utc": "2026-11-26T17:51:46+00:00"
 }
