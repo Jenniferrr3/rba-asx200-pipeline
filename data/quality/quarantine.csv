@@ -31,3 +31,4 @@ quarantined_at_utc,run_id,source,reason,record
 2026-12-15T03:59:21+00:00,20261215T035920Z-55af16,rba,missing_cash_rate_target,"{""date_raw"": ""15-Dec-2026"", ""cash_rate_target"": """", ""interbank_overnight_rate"": """"}"
 2026-12-16T03:06:14+00:00,20261216T030612Z-38455f,rba,missing_cash_rate_target,"{""date_raw"": ""16-Dec-2026"", ""cash_rate_target"": """", ""interbank_overnight_rate"": """"}"
 2026-12-16T18:16:50+00:00,20261216T181648Z-08a641,rba,missing_cash_rate_target,"{""date_raw"": ""16-Dec-2026"", ""cash_rate_target"": """", ""interbank_overnight_rate"": """"}"
+2026-12-17T14:34:07+00:00,20261217T143405Z-711e9d,rba,missing_cash_rate_target,"{""date_raw"": ""17-Dec-2026"", ""cash_rate_target"": """", ""interbank_overnight_rate"": """"}"
