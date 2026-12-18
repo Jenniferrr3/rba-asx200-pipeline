@@ -164,3 +164,8 @@ ts_utc,run_id,source,rule,rows_in,rows_passed,rows_quarantined,rows_flagged
 2026-12-17T14:34:07+00:00,20261217T143405Z-711e9d,rba,flag:interbank_rate_blank_kept,4041,4040,0,0
 2026-12-17T14:34:07+00:00,20261217T143405Z-711e9d,asx200,_total,508,508,0,0
 2026-12-17T14:34:07+00:00,20261217T143405Z-711e9d,asx200,flag:zero_or_missing_volume_set_blank,508,508,0,2
+2026-12-18T14:18:24+00:00,20261218T141822Z-bf58fe,rba,_total,4042,4041,1,0
+2026-12-18T14:18:24+00:00,20261218T141822Z-bf58fe,rba,missing_cash_rate_target,4042,4041,1,0
+2026-12-18T14:18:24+00:00,20261218T141822Z-bf58fe,rba,flag:interbank_rate_blank_kept,4042,4041,0,0
+2026-12-18T14:18:25+00:00,20261218T141822Z-bf58fe,asx200,_total,508,508,0,0
+2026-12-18T14:18:25+00:00,20261218T141822Z-bf58fe,asx200,flag:zero_or_missing_volume_set_blank,508,508,0,2
