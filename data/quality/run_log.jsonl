@@ -257,3 +257,10 @@
 {"ts_utc": "2026-12-23T15:07:25+00:00", "run_id": "20261223T150723Z-006f0a", "source": "asx200", "stage": "land_raw", "status": "ok", "path": "data/raw/asx200/ingest_date=2026-12-23/20261223T150723Z-006f0a.csv"}
 {"ts_utc": "2026-12-23T15:07:25+00:00", "run_id": "20261223T150723Z-006f0a", "source": "asx200", "stage": "curated", "status": "ok", "rows": 507, "quarantined": 0}
 {"ts_utc": "2026-12-23T15:07:25+00:00", "run_id": "20261223T150723Z-006f0a", "source": "all", "stage": "serve", "status": "ok", "rows": 507}
+{"ts_utc": "2026-12-24T15:02:01+00:00", "run_id": "20261224T150159Z-45f02e", "source": "rba", "stage": "fetch", "status": "ok", "attempt": 1, "bytes": 311305}
+{"ts_utc": "2026-12-24T15:02:01+00:00", "run_id": "20261224T150159Z-45f02e", "source": "rba", "stage": "land_raw", "status": "ok", "path": "data/raw/rba/ingest_date=2026-12-24/20261224T150159Z-45f02e.csv"}
+{"ts_utc": "2026-12-24T15:02:01+00:00", "run_id": "20261224T150159Z-45f02e", "source": "rba", "stage": "curated", "status": "ok", "rows": 4045, "quarantined": 1}
+{"ts_utc": "2026-12-24T15:02:02+00:00", "run_id": "20261224T150159Z-45f02e", "source": "asx200", "stage": "fetch", "status": "ok", "attempt": 1, "bytes": 52234}
+{"ts_utc": "2026-12-24T15:02:02+00:00", "run_id": "20261224T150159Z-45f02e", "source": "asx200", "stage": "land_raw", "status": "ok", "path": "data/raw/asx200/ingest_date=2026-12-24/20261224T150159Z-45f02e.csv"}
+{"ts_utc": "2026-12-24T15:02:02+00:00", "run_id": "20261224T150159Z-45f02e", "source": "asx200", "stage": "curated", "status": "ok", "rows": 508, "quarantined": 0}
+{"ts_utc": "2026-12-24T15:02:02+00:00", "run_id": "20261224T150159Z-45f02e", "source": "all", "stage": "serve", "status": "ok", "rows": 508}
